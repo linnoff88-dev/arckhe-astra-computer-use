@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="astracu">
+  <meta name="ARCKHÉ-course" content="astracu">
   <title>O contrato de prompt em quatro partes | Computer Use com o GPT-6 Astra</title>
   <meta name="description" content="Os cinco prompts do kit parecem longos, mas têÂªm a mesma espinha: nomear o app, descrever o resultado, delimitar o que pode mudar e dizer como provar que terminou. Este mêÂ³dulo ensina a espinha e entrega o modelo reutilizêÂ¡vel para qualquer trabalho seu.">
 
@@ -12,22 +12,22 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-      else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+      else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
     } catch (e) { p = clone(DEF); }
-    var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
     html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
     html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style; var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
     var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
     s.setProperty('--font-body', fam);
@@ -47,7 +47,7 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (obrigatêÂ³rio em toda pêÂ¡gina) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
  "course": "astracu",
  "tracks": [
@@ -213,16 +213,16 @@
     .qz-fb { display:none; } .qz[data-answered] .qz-fb { display:block; }
 
     /* TOC do mêÂ³dulo êÂ© um bloco inline, nêÂ£o uma barra lateral sticky */
-    [data-ARCKHê-toc] { position: static !important; top: auto !important; max-height: none !important; }
+    [data-ARCKHÉ-toc] { position: static !important; top: auto !important; max-height: none !important; }
     /* Painel de aparêÂªncia (classes internas) */
-    .ARCKHê-appearance-sec { margin-bottom: .75rem; }
-    .ARCKHê-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
-    .ARCKHê-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
-    .ARCKHê-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
-    .ARCKHê-chip:hover { border-color: #FACC15; }
-    .ARCKHê-chip[aria-pressed="true"], .ARCKHê-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
-    html:not(.dark) .ARCKHê-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
-    html:not(.dark) .ARCKHê-chip[aria-pressed="true"], html:not(.dark) .ARCKHê-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
+    .ARCKHÉ-appearance-sec { margin-bottom: .75rem; }
+    .ARCKHÉ-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
+    .ARCKHÉ-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
+    .ARCKHÉ-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
+    .ARCKHÉ-chip:hover { border-color: #FACC15; }
+    .ARCKHÉ-chip[aria-pressed="true"], .ARCKHÉ-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
+    html:not(.dark) .ARCKHÉ-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
+    html:not(.dark) .ARCKHÉ-chip[aria-pressed="true"], html:not(.dark) .ARCKHÉ-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
     /* Code box */
     .codebox pre { white-space: pre-wrap; word-break: break-word; }
     
@@ -240,9 +240,9 @@
             <span class="font-bold text-lg hidden md:inline">Computer Use</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600 hidden sm:inline">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium hidden sm:inline">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium hidden sm:inline">PRO</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../../curso/trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -253,11 +253,11 @@
             <span class="sm:hidden">T2</span>
             <span class="hidden sm:inline">Cinco fluxos</span>
           </a>
-          <button type="button" data-ARCKHê-journey-open class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold text-primary bg-primary/10 hover:bg-primary/20 transition-colors">
+          <button type="button" data-ARCKHÉ-journey-open class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold text-primary bg-primary/10 hover:bg-primary/20 transition-colors">
             <span>ê°Å¸Â§Â­</span><span>Minha jornada</span>
-            <span data-ARCKHê-journey-badge class="text-xs px-1.5 py-0.5 rounded-full bg-primary/20"></span>
+            <span data-ARCKHÉ-journey-badge class="text-xs px-1.5 py-0.5 rounded-full bg-primary/20"></span>
           </button>
-          <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="AparêÂªncia e leitura">
+          <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="AparêÂªncia e leitura">
             <span aria-hidden="true">Aa</span>
           </button>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="Tema claro/escuro">
@@ -269,40 +269,40 @@
     </div>
   </nav>
   
-  <div data-ARCKHê-appearance class="ARCKHê-appearance-pop" role="region" aria-label="AparêÂªncia e leitura">
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Tema</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-theme="ARCKHê-dark" class="ARCKHê-chip">Escuro</button>
-        <button type="button" data-ARCKHê-set-theme="claro" class="ARCKHê-chip">Claro</button>
-        <button type="button" data-ARCKHê-set-theme="sepia" class="ARCKHê-chip">SêÂ©pia</button>
-        <button type="button" data-ARCKHê-set-theme="foco" class="ARCKHê-chip">Foco</button>
-        <button type="button" data-ARCKHê-set-theme="contraste" class="ARCKHê-chip">Contraste</button>
+  <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop" role="region" aria-label="AparêÂªncia e leitura">
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Tema</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="ARCKHÉ-chip">Escuro</button>
+        <button type="button" data-ARCKHÉ-set-theme="claro" class="ARCKHÉ-chip">Claro</button>
+        <button type="button" data-ARCKHÉ-set-theme="sepia" class="ARCKHÉ-chip">SêÂ©pia</button>
+        <button type="button" data-ARCKHÉ-set-theme="foco" class="ARCKHÉ-chip">Foco</button>
+        <button type="button" data-ARCKHÉ-set-theme="contraste" class="ARCKHÉ-chip">Contraste</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Tamanho do texto</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-fontscale="90" class="ARCKHê-chip">A-</button>
-        <button type="button" data-ARCKHê-set-fontscale="100" class="ARCKHê-chip">A</button>
-        <button type="button" data-ARCKHê-set-fontscale="115" class="ARCKHê-chip">A+</button>
-        <button type="button" data-ARCKHê-set-fontscale="130" class="ARCKHê-chip">A++</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Tamanho do texto</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-fontscale="90" class="ARCKHÉ-chip">A-</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="100" class="ARCKHÉ-chip">A</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="115" class="ARCKHÉ-chip">A+</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="130" class="ARCKHÉ-chip">A++</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Fonte</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-font="inter" class="ARCKHê-chip">Inter</button>
-        <button type="button" data-ARCKHê-set-font="system" class="ARCKHê-chip">Sistema</button>
-        <button type="button" data-ARCKHê-set-font="leitura" class="ARCKHê-chip">Leitura</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Fonte</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-font="inter" class="ARCKHÉ-chip">Inter</button>
+        <button type="button" data-ARCKHÉ-set-font="system" class="ARCKHÉ-chip">Sistema</button>
+        <button type="button" data-ARCKHÉ-set-font="leitura" class="ARCKHÉ-chip">Leitura</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Entrelinha</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-leading="1.5" class="ARCKHê-chip">Compacta</button>
-        <button type="button" data-ARCKHê-set-leading="1.7" class="ARCKHê-chip">Normal</button>
-        <button type="button" data-ARCKHê-set-leading="1.9" class="ARCKHê-chip">Ampla</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Entrelinha</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-leading="1.5" class="ARCKHÉ-chip">Compacta</button>
+        <button type="button" data-ARCKHÉ-set-leading="1.7" class="ARCKHÉ-chip">Normal</button>
+        <button type="button" data-ARCKHÉ-set-leading="1.9" class="ARCKHÉ-chip">Ampla</button>
       </div>
     </div>
   </div>
@@ -326,15 +326,15 @@
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">45</div><div class="text-xs text-neutral-400">Minutos</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:1-2" class="ARCKHê-meter max-w-md mt-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo">
-        <div class="flex justify-between text-sm text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar h-2 bg-dark-700 rounded-full overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-emerald-500 rounded-full transition-all" data-ARCKHê-meter-fill style="width:0%"></div></div>
+      <div data-ARCKHÉ-meter="modulo:1-2" class="ARCKHÉ-meter max-w-md mt-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo">
+        <div class="flex justify-between text-sm text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar h-2 bg-dark-700 rounded-full overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-emerald-500 rounded-full transition-all" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
       </div>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 ARCKHê-prose" data-ARCKHê-module="1-2" data-ARCKHê-track="1">
-    <nav aria-label="TêÂ³picos deste mêÂ³dulo" class="mb-12 bg-dark-800 rounded-xl border border-dark-600 p-5" data-ARCKHê-toc>
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 ARCKHÉ-prose" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1">
+    <nav aria-label="TêÂ³picos deste mêÂ³dulo" class="mb-12 bg-dark-800 rounded-xl border border-dark-600 p-5" data-ARCKHÉ-toc>
       <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500 mb-3">Neste mêÂ³dulo</p>
       <ol class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
         <li><a href="#topico-1" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">1</span><span>APP êÂ· RESULTADO êÂ· ESCOPO êÂ· PROVA</span></a></li><li><a href="#topico-2" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">2</span><span>Marcadores: o que vocêÂª troca e o que preserva</span></a></li><li><a href="#topico-3" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">3</span><span>Prova de conclusêÂ£o nêÂ£o êÂ© screenshot</span></a></li><li><a href="#topico-4" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">4</span><span>O bloqueio exato com evidêÂªncia</span></a></li><li><a href="#topico-5" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">5</span><span>O modelo reutilizêÂ¡vel para qualquer trabalho</span></a></li><li><a href="#topico-6" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">6</span><span>"Make it yours": adaptar cada fluxo ao seu caso</span></a></li>
@@ -342,17 +342,17 @@
     </nav>
 
     <!-- TêâPICO 1 -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-1-2#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-1-2#topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold">ê°Å¸Â§Â± APP êÂ· RESULTADO êÂ· ESCOPO êÂ· PROVA</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-p1">O guia de campo resume o que faz um prompt de computer use funcionar em quatro linhas. <strong class="text-emerald-400">APP</strong>: nomeie o app, workspace ou navegador exato. <strong class="text-emerald-400">RESULTADO</strong>: descreva a coisa êÂºtil que vocêÂª quer no fim. <strong class="text-emerald-400">ESCOPO</strong>: diga quais arquivos ou configuraêÂ§êÂµes podem mudar. <strong class="text-emerald-400">PROVA</strong>: diga como o agente deve verificar que terminou.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-p1">O guia de campo resume o que faz um prompt de computer use funcionar em quatro linhas. <strong class="text-emerald-400">APP</strong>: nomeie o app, workspace ou navegador exato. <strong class="text-emerald-400">RESULTADO</strong>: descreva a coisa êÂºtil que vocêÂª quer no fim. <strong class="text-emerald-400">ESCOPO</strong>: diga quais arquivos ou configuraêÂ§êÂµes podem mudar. <strong class="text-emerald-400">PROVA</strong>: diga como o agente deve verificar que terminou.</p>
 
       <aside class="bg-dark-800/60 rounded-xl border border-dashed border-emerald-500/30 p-5 mb-6">
         <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-3">Novo aqui? Termos deste têÂ³pico</p>
         <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
-          <div><dt class="font-semibold text-neutral-100">Marcador (placeholder)</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-2-p2">Um trecho entre sinais de menor e maior, como <code>&lt;SOURCE_VIDEO_PATH&gt;</code>, que vocêÂª substitui pelo seu valor antes de rodar. Nunca fica no prompt final.</dd></div><div><dt class="font-semibold text-neutral-100">Escopo</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-2-p3">A lista do que o agente tem permissêÂ£o de alterar. Tudo fora dela êÂ© intocêÂ¡vel, mesmo que pareêÂ§a êÂºtil.</dd></div><div><dt class="font-semibold text-neutral-100">Prova de conclusêÂ£o</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-2-p4">A evidêÂªncia concreta de que a tarefa terminou: um arquivo que abre, um valor que persiste, uma comparaêÂ§êÂ£o com a fonte. NêÂ£o êÂ© a frase "concluêÂ­do".</dd></div><div><dt class="font-semibold text-neutral-100">Bloqueio (blocker)</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-2-p5">A resposta correta quando algo impede a tarefa: a tela exata onde parou, o que falta e a aêÂ§êÂ£o necessêÂ¡ria de quem opera.</dd></div>
+          <div><dt class="font-semibold text-neutral-100">Marcador (placeholder)</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-2-p2">Um trecho entre sinais de menor e maior, como <code>&lt;SOURCE_VIDEO_PATH&gt;</code>, que vocêÂª substitui pelo seu valor antes de rodar. Nunca fica no prompt final.</dd></div><div><dt class="font-semibold text-neutral-100">Escopo</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-2-p3">A lista do que o agente tem permissêÂ£o de alterar. Tudo fora dela êÂ© intocêÂ¡vel, mesmo que pareêÂ§a êÂºtil.</dd></div><div><dt class="font-semibold text-neutral-100">Prova de conclusêÂ£o</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-2-p4">A evidêÂªncia concreta de que a tarefa terminou: um arquivo que abre, um valor que persiste, uma comparaêÂ§êÂ£o com a fonte. NêÂ£o êÂ© a frase "concluêÂ­do".</dd></div><div><dt class="font-semibold text-neutral-100">Bloqueio (blocker)</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-2-p5">A resposta correta quando algo impede a tarefa: a tela exata onde parou, o que falta e a aêÂ§êÂ£o necessêÂ¡ria de quem opera.</dd></div>
         </dl>
       </aside>
 
@@ -382,21 +382,21 @@
         </table>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 2 -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-1-2#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-1-2#topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÂ¤ Marcadores: o que vocêÂª troca e o que preserva</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-p6">Os prompts do kit vêÂªm em arquivos de texto separados justamente para copiar sem perder nada. A regra êÂ© mecêÂ¢nica: tudo que estêÂ¡ entre <code>&lt;</code> e <code>&gt;</code> êÂ© seu para preencher; o resto êÂ© o contrato e fica como estêÂ¡ atêÂ© vocêÂª entender por que cada frase existe.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-p6">Os prompts do kit vêÂªm em arquivos de texto separados justamente para copiar sem perder nada. A regra êÂ© mecêÂ¢nica: tudo que estêÂ¡ entre <code>&lt;</code> e <code>&gt;</code> êÂ© seu para preencher; o resto êÂ© o contrato e fica como estêÂ¡ atêÂ© vocêÂª entender por que cada frase existe.</p>
 
       <div class="overflow-x-auto rounded-xl border border-dark-600 mb-6">
         <table class="w-full text-sm text-left">
@@ -419,24 +419,24 @@
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Regra prêÂ¡tica</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-2-p7">Antes de colar, procure o sinal de menor no seu prompt final. Se ainda houver algum, vocêÂª nêÂ£o terminou de preencher. Depois, leia as frases que comeêÂ§am com "Do not" e confirme que todas continuam lêÂ¡.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-2-p7">Antes de colar, procure o sinal de menor no seu prompt final. Se ainda houver algum, vocêÂª nêÂ£o terminou de preencher. Depois, leia as frases que comeêÂ§am com "Do not" e confirme que todas continuam lêÂ¡.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 3 -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-1-2#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-1-2#topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold">ê¢Åâ¦ Prova de conclusêÂ£o nêÂ£o êÂ© screenshot</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-p8">O guia êÂ© explêÂ­cito num ponto que a maioria dos tutoriais ignora: "uma captura de tela ou um nome de arquivo sozinho nêÂ£o prova conclusêÂ£o". Cada fluxo define a prêÂ³pria prova, mas todas cabem em trêÂªs famêÂ­lias: <strong class="text-emerald-400">o artefato funciona</strong>, <strong class="text-emerald-400">o estado persiste</strong> e <strong class="text-emerald-400">a afirmaêÂ§êÂ£o bate com a fonte</strong>.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-p8">O guia êÂ© explêÂ­cito num ponto que a maioria dos tutoriais ignora: "uma captura de tela ou um nome de arquivo sozinho nêÂ£o prova conclusêÂ£o". Cada fluxo define a prêÂ³pria prova, mas todas cabem em trêÂªs famêÂ­lias: <strong class="text-emerald-400">o artefato funciona</strong>, <strong class="text-emerald-400">o estado persiste</strong> e <strong class="text-emerald-400">a afirmaêÂ§êÂ£o bate com a fonte</strong>.</p>
 
       <figure class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
         <svg viewBox="0 0 800 266" class="w-full h-auto" role="img" aria-label="Sinais fracos contra provas fortes: êÂ  esquerda o que sêÂ³ parece conclusêÂ£o, êÂ  direita o que de fato prova"><defs>
@@ -459,40 +459,40 @@
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê°Å¸âÂ¦</div>
           <h4 class="font-semibold text-emerald-400 mb-2">O artefato funciona</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p9">Fluxo 04: o vêÂ­deo exportado precisa decodificar, conter imagem e som e estar na resoluêÂ§êÂ£o da fonte. Fluxo 01: o JSON exportado tem os campos preenchidos, e o que falta estêÂ¡ marcado "unknown", nunca zero.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p9">Fluxo 04: o vêÂ­deo exportado precisa decodificar, conter imagem e som e estar na resoluêÂ§êÂ£o da fonte. Fluxo 01: o JSON exportado tem os campos preenchidos, e o que falta estêÂ¡ marcado "unknown", nunca zero.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê°Å¸âÂ</div>
           <h4 class="font-semibold text-emerald-400 mb-2">O estado persiste</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p10">Fluxo 05: sair da tela de configuraêÂ§êÂµes, reabrir e ver o mesmo valor. Fluxo 03: fechar e reabrir a conversa do app e confirmar que o contexto sobreviveu.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p10">Fluxo 05: sair da tela de configuraêÂ§êÂµes, reabrir e ver o mesmo valor. Fluxo 03: fechar e reabrir a conversa do app e confirmar que o contexto sobreviveu.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê°Å¸âÅ½</div>
           <h4 class="font-semibold text-emerald-400 mb-2">Bate com a fonte</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p11">Fluxo 02: uma resposta material do MCP conferida contra a fonte de onde veio. Fluxo 01: ao menos uma tarifa exportada comparada com o que estêÂ¡ visêÂ­vel na pêÂ¡gina.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p11">Fluxo 02: uma resposta material do MCP conferida contra a fonte de onde veio. Fluxo 01: ao menos uma tarifa exportada comparada com o que estêÂ¡ visêÂ­vel na pêÂ¡gina.</p>
         </div>
       </div>
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> A frase que parece prova e nêÂ£o êÂ©</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-2-p12">"Comparei a duraêÂ§êÂ£o: a ediêÂ§êÂ£o ficou 3 minutos mais curta." O prompt 04 manda reportar a duraêÂ§êÂ£o antes e depois "sem tratar uma ediêÂ§êÂ£o mais curta como prova de qualidade". Cortar demais tambêÂ©m encurta. A prova êÂ© ouvir os cortes e confirmar que o conteêÂºdo êÂºnico sobreviveu.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-2-p12">"Comparei a duraêÂ§êÂ£o: a ediêÂ§êÂ£o ficou 3 minutos mais curta." O prompt 04 manda reportar a duraêÂ§êÂ£o antes e depois "sem tratar uma ediêÂ§êÂ£o mais curta como prova de qualidade". Cortar demais tambêÂ©m encurta. A prova êÂ© ouvir os cortes e confirmar que o conteêÂºdo êÂºnico sobreviveu.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 4 -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-1-2#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-1-2#topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold">ê°Å¸Â§Â± O bloqueio exato com evidêÂªncia</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-p13">Os cinco prompts repetem a mesma instruêÂ§êÂ£o com palavras diferentes: "stop with the exact blocker", "stop at that screen and tell me the exact action needed", "return the evidence and next diagnostic step". O bloqueio nêÂ£o êÂ© falha do fluxo. êâ° uma das saêÂ­das previstas.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-p13">Os cinco prompts repetem a mesma instruêÂ§êÂ£o com palavras diferentes: "stop with the exact blocker", "stop at that screen and tell me the exact action needed", "return the evidence and next diagnostic step". O bloqueio nêÂ£o êÂ© falha do fluxo. êâ° uma das saêÂ­das previstas.</p>
 
       <div class="space-y-5 mb-6">
         <h3 class="text-lg font-semibold text-emerald-400 mb-2">Anatomia de um bloqueio bem reportado</h3>
@@ -502,7 +502,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Onde parou</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p14">A tela, janela ou etapa exata. "Na tela de login do Descript" e nêÂ£o "nêÂ£o consegui abrir".</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p14">A tela, janela ou etapa exata. "Na tela de login do Descript" e nêÂ£o "nêÂ£o consegui abrir".</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -510,7 +510,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">O que falta</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p15">A condiêÂ§êÂ£o ausente: credencial, controle que nêÂ£o existe nesta versêÂ£o do app, ferramenta nêÂ£o habilitada na sessêÂ£o, arquivo que nêÂ£o decodifica.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p15">A condiêÂ§êÂ£o ausente: credencial, controle que nêÂ£o existe nesta versêÂ£o do app, ferramenta nêÂ£o habilitada na sessêÂ£o, arquivo que nêÂ£o decodifica.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -518,7 +518,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">EvidêÂªncia</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p16">A captura daquela tela ou a mensagem de erro literal. Aqui a captura serve: ela documenta o bloqueio, nêÂ£o prova conclusêÂ£o.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p16">A captura daquela tela ou a mensagem de erro literal. Aqui a captura serve: ela documenta o bloqueio, nêÂ£o prova conclusêÂ£o.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -526,7 +526,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">A aêÂ§êÂ£o de quem opera</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p17">O que vocêÂª precisa fazer para destravar: fazer login, abrir o espelhamento, habilitar a ferramenta, fornecer o caminho certo.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p17">O que vocêÂª precisa fazer para destravar: fazer login, abrir o espelhamento, habilitar a ferramenta, fornecer o caminho certo.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -534,7 +534,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">O que jêÂ¡ estêÂ¡ feito e o que nêÂ£o foi tocado</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-2-p18">Separar concluêÂ­do, jêÂ¡-correto e bloqueado, como o prompt 05 exige. Nada fica ambêÂ­guo.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-2-p18">Separar concluêÂ­do, jêÂ¡-correto e bloqueado, como o prompt 05 exige. Nada fica ambêÂ­guo.</p>
           </div>
         </div>
       </div>
@@ -552,24 +552,24 @@
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> PeêÂ§a isso por escrito</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-2-p19">Inclua no seu prompt a frase "se algo bloquear, pare naquela tela e me diga a aêÂ§êÂ£o exata necessêÂ¡ria; separe concluêÂ­do, jêÂ¡-correto e bloqueado". êâ° a linha que transforma uma sessêÂ£o perdida numa lista de pendêÂªncias.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-2-p19">Inclua no seu prompt a frase "se algo bloquear, pare naquela tela e me diga a aêÂ§êÂ£o exata necessêÂ¡ria; separe concluêÂ­do, jêÂ¡-correto e bloqueado". êâ° a linha que transforma uma sessêÂ£o perdida numa lista de pendêÂªncias.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 5 -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-1-2#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-1-2#topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÂ O modelo reutilizêÂ¡vel para qualquer trabalho</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-p20">O kit fecha com um prompt curto para qualquer tarefa que nêÂ£o seja um dos cinco fluxos. Ele êÂ© o contrato de quatro partes em forma de formulêÂ¡rio. Abaixo, traduzido e com os marcadores preservados.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-p20">O kit fecha com um prompt curto para qualquer tarefa que nêÂ£o seja um dos cinco fluxos. Ele êÂ© o contrato de quatro partes em forma de formulêÂ¡rio. Abaixo, traduzido e com os marcadores preservados.</p>
 
       <div class="codebox bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
         <div class="px-5 py-3 border-b border-dark-600 flex items-start justify-between gap-3 flex-wrap">
@@ -622,24 +622,24 @@ Depois do trabalho, verifique o resultado na interface ou no artefato exportado.
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Exemplo preenchido</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-2-p21">App: o navegador interno do Codex. Resultado: a lista de todos os cursos publicados em ARCKHê AI com têÂ­tulo e link, exportada em CSV. Entradas: a URL da home. Escopo: nada muda no site, sêÂ³ leitura. Sucesso: o CSV tem ao menos 200 linhas e 3 têÂ­tulos escolhidos por mim aparecem nele. EntregêÂ¡veis: o CSV e uma captura da êÂºltima pêÂ¡gina visitada. OrêÂ§amento: 15 minutos.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-2-p21">App: o navegador interno do Codex. Resultado: a lista de todos os cursos publicados em ARCKHÉ AI com têÂ­tulo e link, exportada em CSV. Entradas: a URL da home. Escopo: nada muda no site, sêÂ³ leitura. Sucesso: o CSV tem ao menos 200 linhas e 3 têÂ­tulos escolhidos por mim aparecem nele. EntregêÂ¡veis: o CSV e uma captura da êÂºltima pêÂ¡gina visitada. OrêÂ§amento: 15 minutos.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 6 -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-1-2#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-1-2#topico-6" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÂ§ "Make it yours": adaptar cada fluxo ao seu caso</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-p22">Cada pêÂ¡gina do guia termina com um parêÂ¡grafo "make it yours". Juntos, eles formam a regra de adaptaêÂ§êÂ£o: <strong class="text-emerald-400">troque o app e a condiêÂ§êÂ£o de sucesso, preserve as checagens de evidêÂªncia</strong>.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-p22">Cada pêÂ¡gina do guia termina com um parêÂ¡grafo "make it yours". Juntos, eles formam a regra de adaptaêÂ§êÂ£o: <strong class="text-emerald-400">troque o app e a condiêÂ§êÂ£o de sucesso, preserve as checagens de evidêÂªncia</strong>.</p>
 
       <div class="overflow-x-auto rounded-xl border border-dark-600 mb-6">
         <table class="w-full text-sm text-left">
@@ -671,14 +671,14 @@ Devolva: checagens que passaram, falhas reproduzidas, evidêÂªncia e a corre
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Teste de estrutura</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-2-p23">Se ao adaptar um prompt vocêÂª apagou uma frase que comeêÂ§a com "verify", "confirm", "compare" ou "do not", pare. Essas sêÂ£o as checagens de evidêÂªncia. O guia manda preservêÂ¡-las em todas as variaêÂ§êÂµes.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-2-p23">Se ao adaptar um prompt vocêÂª apagou uma frase que comeêÂ§a com "verify", "confirm", "compare" ou "do not", pare. Essas sêÂ£o as checagens de evidêÂªncia. O guia manda preservêÂ¡-las em todas as variaêÂ§êÂµes.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
@@ -733,8 +733,8 @@ Devolva: checagens que passaram, falhas reproduzidas, evidêÂªncia e a corre
   <footer class="border-t border-dark-600 mt-16 py-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
       <p>Computer Use com o GPT-6 Astra êÂ· Trilha 1 ê¢â¬â Fundamentos e contrato êÂ· 2026 êÂ·
-        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> -
-        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300">PRO</a></p>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> -
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300">PRO</a></p>
       <p class="text-xs">Fontes: <a href="https://www.youtube.com/watch?v=tU-fO6cADvQ" target="_blank" class="text-sky-400 hover:text-sky-300">vêÂ­deo "O uso do computador pelo GPT-6 Astra êÂ© absurdamente bom"</a> êÂ· Computer Use Field Guide e kit de prompts (Prompt Advisers, 05/09/2026) êÂ· <a href="https://github.com/promptadvisers/google-flights-cli" target="_blank" class="text-sky-400 hover:text-sky-300">google-flights-cli</a> (MIT). Prompts traduzidos e adaptados.</p>
     </div>
   </footer>
@@ -764,7 +764,7 @@ Devolva: checagens que passaram, falhas reproduzidas, evidêÂªncia e a corre
       html.classList.toggle('dark');
       const dark = html.classList.contains('dark');
       localStorage.setItem('theme', dark ? 'dark' : 'light');
-      if (window.ARCKHê && ARCKHê.setPref) { try { ARCKHê.setPref('theme', dark ? 'ARCKHê-dark' : 'claro'); } catch (e) {} }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { try { ARCKHÉ.setPref('theme', dark ? 'ARCKHÉ-dark' : 'claro'); } catch (e) {} }
     });
     function openModal(modalId) { const m = document.getElementById(modalId); if (m) { m.classList.remove('hidden'); document.body.style.overflow = 'hidden'; } }
     function closeModal() { document.querySelectorAll('.modal').forEach(m => m.classList.add('hidden')); document.body.style.overflow = 'auto'; }
@@ -789,7 +789,7 @@ Devolva: checagens que passaram, falhas reproduzidas, evidêÂªncia e a corre
 
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

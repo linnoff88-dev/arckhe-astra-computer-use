@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="astracu">
+  <meta name="ARCKHÉ-course" content="astracu">
   <title>Busca vira ferramenta | Computer Use com o GPT-6 Astra</title>
   <meta name="description" content="Google Flights nêÂ£o tem API. Com computer use vocêÂª faz a busca uma vez, o agente entende como chegou lêÂ¡ e gera uma ferramenta de linha de comando que qualquer agente, com qualquer modelo, roda depois. êâ° o fluxo que mais rende porque transforma um custo repetido em custo êÂºnico.">
 
@@ -12,22 +12,22 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-      else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+      else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
     } catch (e) { p = clone(DEF); }
-    var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
     html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
     html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style; var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
     var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
     s.setProperty('--font-body', fam);
@@ -47,7 +47,7 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (obrigatêÂ³rio em toda pêÂ¡gina) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
  "course": "astracu",
  "tracks": [
@@ -213,16 +213,16 @@
     .qz-fb { display:none; } .qz[data-answered] .qz-fb { display:block; }
 
     /* TOC do mêÂ³dulo êÂ© um bloco inline, nêÂ£o uma barra lateral sticky */
-    [data-ARCKHê-toc] { position: static !important; top: auto !important; max-height: none !important; }
+    [data-ARCKHÉ-toc] { position: static !important; top: auto !important; max-height: none !important; }
     /* Painel de aparêÂªncia (classes internas) */
-    .ARCKHê-appearance-sec { margin-bottom: .75rem; }
-    .ARCKHê-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
-    .ARCKHê-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
-    .ARCKHê-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
-    .ARCKHê-chip:hover { border-color: #FACC15; }
-    .ARCKHê-chip[aria-pressed="true"], .ARCKHê-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
-    html:not(.dark) .ARCKHê-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
-    html:not(.dark) .ARCKHê-chip[aria-pressed="true"], html:not(.dark) .ARCKHê-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
+    .ARCKHÉ-appearance-sec { margin-bottom: .75rem; }
+    .ARCKHÉ-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
+    .ARCKHÉ-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
+    .ARCKHÉ-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
+    .ARCKHÉ-chip:hover { border-color: #FACC15; }
+    .ARCKHÉ-chip[aria-pressed="true"], .ARCKHÉ-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
+    html:not(.dark) .ARCKHÉ-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
+    html:not(.dark) .ARCKHÉ-chip[aria-pressed="true"], html:not(.dark) .ARCKHÉ-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
     /* Code box */
     .codebox pre { white-space: pre-wrap; word-break: break-word; }
     
@@ -240,9 +240,9 @@
             <span class="font-bold text-lg hidden md:inline">Computer Use</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600 hidden sm:inline">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium hidden sm:inline">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium hidden sm:inline">PRO</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../../curso/trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -253,11 +253,11 @@
             <span class="sm:hidden">T2</span>
             <span class="hidden sm:inline">Cinco fluxos</span>
           </a>
-          <button type="button" data-ARCKHê-journey-open class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold text-primary bg-primary/10 hover:bg-primary/20 transition-colors">
+          <button type="button" data-ARCKHÉ-journey-open class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold text-primary bg-primary/10 hover:bg-primary/20 transition-colors">
             <span>ê°Å¸Â§Â­</span><span>Minha jornada</span>
-            <span data-ARCKHê-journey-badge class="text-xs px-1.5 py-0.5 rounded-full bg-primary/20"></span>
+            <span data-ARCKHÉ-journey-badge class="text-xs px-1.5 py-0.5 rounded-full bg-primary/20"></span>
           </button>
-          <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="AparêÂªncia e leitura">
+          <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="AparêÂªncia e leitura">
             <span aria-hidden="true">Aa</span>
           </button>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="Tema claro/escuro">
@@ -269,40 +269,40 @@
     </div>
   </nav>
   
-  <div data-ARCKHê-appearance class="ARCKHê-appearance-pop" role="region" aria-label="AparêÂªncia e leitura">
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Tema</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-theme="ARCKHê-dark" class="ARCKHê-chip">Escuro</button>
-        <button type="button" data-ARCKHê-set-theme="claro" class="ARCKHê-chip">Claro</button>
-        <button type="button" data-ARCKHê-set-theme="sepia" class="ARCKHê-chip">SêÂ©pia</button>
-        <button type="button" data-ARCKHê-set-theme="foco" class="ARCKHê-chip">Foco</button>
-        <button type="button" data-ARCKHê-set-theme="contraste" class="ARCKHê-chip">Contraste</button>
+  <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop" role="region" aria-label="AparêÂªncia e leitura">
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Tema</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="ARCKHÉ-chip">Escuro</button>
+        <button type="button" data-ARCKHÉ-set-theme="claro" class="ARCKHÉ-chip">Claro</button>
+        <button type="button" data-ARCKHÉ-set-theme="sepia" class="ARCKHÉ-chip">SêÂ©pia</button>
+        <button type="button" data-ARCKHÉ-set-theme="foco" class="ARCKHÉ-chip">Foco</button>
+        <button type="button" data-ARCKHÉ-set-theme="contraste" class="ARCKHÉ-chip">Contraste</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Tamanho do texto</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-fontscale="90" class="ARCKHê-chip">A-</button>
-        <button type="button" data-ARCKHê-set-fontscale="100" class="ARCKHê-chip">A</button>
-        <button type="button" data-ARCKHê-set-fontscale="115" class="ARCKHê-chip">A+</button>
-        <button type="button" data-ARCKHê-set-fontscale="130" class="ARCKHê-chip">A++</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Tamanho do texto</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-fontscale="90" class="ARCKHÉ-chip">A-</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="100" class="ARCKHÉ-chip">A</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="115" class="ARCKHÉ-chip">A+</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="130" class="ARCKHÉ-chip">A++</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Fonte</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-font="inter" class="ARCKHê-chip">Inter</button>
-        <button type="button" data-ARCKHê-set-font="system" class="ARCKHê-chip">Sistema</button>
-        <button type="button" data-ARCKHê-set-font="leitura" class="ARCKHê-chip">Leitura</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Fonte</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-font="inter" class="ARCKHÉ-chip">Inter</button>
+        <button type="button" data-ARCKHÉ-set-font="system" class="ARCKHÉ-chip">Sistema</button>
+        <button type="button" data-ARCKHÉ-set-font="leitura" class="ARCKHÉ-chip">Leitura</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Entrelinha</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-leading="1.5" class="ARCKHê-chip">Compacta</button>
-        <button type="button" data-ARCKHê-set-leading="1.7" class="ARCKHê-chip">Normal</button>
-        <button type="button" data-ARCKHê-set-leading="1.9" class="ARCKHê-chip">Ampla</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Entrelinha</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-leading="1.5" class="ARCKHÉ-chip">Compacta</button>
+        <button type="button" data-ARCKHÉ-set-leading="1.7" class="ARCKHÉ-chip">Normal</button>
+        <button type="button" data-ARCKHÉ-set-leading="1.9" class="ARCKHÉ-chip">Ampla</button>
       </div>
     </div>
   </div>
@@ -326,15 +326,15 @@
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">50</div><div class="text-xs text-neutral-400">Minutos</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IntermediêÂ¡rio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:2-1" class="ARCKHê-meter max-w-md mt-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo">
-        <div class="flex justify-between text-sm text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar h-2 bg-dark-700 rounded-full overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-blue-500 rounded-full transition-all" data-ARCKHê-meter-fill style="width:0%"></div></div>
+      <div data-ARCKHÉ-meter="modulo:2-1" class="ARCKHÉ-meter max-w-md mt-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo">
+        <div class="flex justify-between text-sm text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar h-2 bg-dark-700 rounded-full overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-blue-500 rounded-full transition-all" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
       </div>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 ARCKHê-prose" data-ARCKHê-module="2-1" data-ARCKHê-track="2">
-    <nav aria-label="TêÂ³picos deste mêÂ³dulo" class="mb-12 bg-dark-800 rounded-xl border border-dark-600 p-5" data-ARCKHê-toc>
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 ARCKHÉ-prose" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2">
+    <nav aria-label="TêÂ³picos deste mêÂ³dulo" class="mb-12 bg-dark-800 rounded-xl border border-dark-600 p-5" data-ARCKHÉ-toc>
       <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500 mb-3">Neste mêÂ³dulo</p>
       <ol class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
         <li><a href="#topico-1" class="flex items-start gap-2 text-neutral-300 hover:text-blue-400"><span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">1</span><span>O problema: um site que vocêÂª consulta toda semana e nêÂ£o tem API</span></a></li><li><a href="#topico-2" class="flex items-start gap-2 text-neutral-300 hover:text-blue-400"><span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">2</span><span>O prompt 01, traduzido</span></a></li><li><a href="#topico-3" class="flex items-start gap-2 text-neutral-300 hover:text-blue-400"><span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">3</span><span>Planejador local e adaptador de navegador sêÂ£o coisas separadas</span></a></li><li><a href="#topico-4" class="flex items-start gap-2 text-neutral-300 hover:text-blue-400"><span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">4</span><span>A prova: dois pares de datas, uma tarifa que confere</span></a></li><li><a href="#topico-5" class="flex items-start gap-2 text-neutral-300 hover:text-blue-400"><span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">5</span><span>Explorar rotas com orêÂ§amento: multi-city e alternativas</span></a></li><li><a href="#topico-6" class="flex items-start gap-2 text-neutral-300 hover:text-blue-400"><span class="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">6</span><span>Medir se o reuso ajuda de verdade</span></a></li>
@@ -342,17 +342,17 @@
     </nav>
 
     <!-- TêâPICO 1 -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-2-1#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-2-1#topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ O problema: um site que vocêÂª consulta toda semana e nêÂ£o tem API</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-p1">No vêÂ­deo-fonte, o autor lembra que no ensino mêÂ©dio vendia acesso a scripts em Python que caêÂ§avam promoêÂ§êÂµes de passagem. "Naquela êÂ©poca isso era ciêÂªncia de foguete; hoje vocêÂª faz com um prompt." A ideia nêÂ£o êÂ© fazer a busca com computer use. êâ° usar computer use <strong class="text-blue-400">uma vez</strong> para que o agente aprenda a interface e escreva uma ferramenta que faêÂ§a o resto.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-p1">No vêÂ­deo-fonte, o autor lembra que no ensino mêÂ©dio vendia acesso a scripts em Python que caêÂ§avam promoêÂ§êÂµes de passagem. "Naquela êÂ©poca isso era ciêÂªncia de foguete; hoje vocêÂª faz com um prompt." A ideia nêÂ£o êÂ© fazer a busca com computer use. êâ° usar computer use <strong class="text-blue-400">uma vez</strong> para que o agente aprenda a interface e escreva uma ferramenta que faêÂ§a o resto.</p>
 
       <aside class="bg-dark-800/60 rounded-xl border border-dashed border-blue-500/30 p-5 mb-6">
         <p class="text-xs font-semibold uppercase tracking-wider text-blue-400 mb-3">Novo aqui? Termos deste têÂ³pico</p>
         <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
-          <div><dt class="font-semibold text-neutral-100">CLI</dt><dd class="text-neutral-400" data-ARCKHê-block="m2-1-p2">Ferramenta de linha de comando: um programa que vocêÂª chama no terminal com parêÂ¢metros (origem, destino, datas) e que devolve um resultado em arquivo.</dd></div><div><dt class="font-semibold text-neutral-100">JSON e CSV</dt><dd class="text-neutral-400" data-ARCKHê-block="m2-1-p3">Dois formatos de arquivo para dados estruturados. JSON para outros programas lerem; CSV para abrir em planilha.</dd></div><div><dt class="font-semibold text-neutral-100">Planejador (planner)</dt><dd class="text-neutral-400" data-ARCKHê-block="m2-1-p4">A parte da ferramenta que roda no seu terminal: monta a busca, valida datas, organiza pastas de saêÂ­da, lêÂª capturas antigas.</dd></div><div><dt class="font-semibold text-neutral-100">Adaptador de navegador</dt><dd class="text-neutral-400" data-ARCKHê-block="m2-1-p5">A parte que precisa de um navegador de verdade para buscar tarifa nova. No kit, sêÂ³ existe dentro do Codex desktop.</dd></div><div><dt class="font-semibold text-neutral-100">Captura (capture)</dt><dd class="text-neutral-400" data-ARCKHê-block="m2-1-p6">O registro do que a pêÂ¡gina mostrou num dado momento, com carimbo de tempo. êâ° a evidêÂªncia da busca.</dd></div>
+          <div><dt class="font-semibold text-neutral-100">CLI</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m2-1-p2">Ferramenta de linha de comando: um programa que vocêÂª chama no terminal com parêÂ¢metros (origem, destino, datas) e que devolve um resultado em arquivo.</dd></div><div><dt class="font-semibold text-neutral-100">JSON e CSV</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m2-1-p3">Dois formatos de arquivo para dados estruturados. JSON para outros programas lerem; CSV para abrir em planilha.</dd></div><div><dt class="font-semibold text-neutral-100">Planejador (planner)</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m2-1-p4">A parte da ferramenta que roda no seu terminal: monta a busca, valida datas, organiza pastas de saêÂ­da, lêÂª capturas antigas.</dd></div><div><dt class="font-semibold text-neutral-100">Adaptador de navegador</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m2-1-p5">A parte que precisa de um navegador de verdade para buscar tarifa nova. No kit, sêÂ³ existe dentro do Codex desktop.</dd></div><div><dt class="font-semibold text-neutral-100">Captura (capture)</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m2-1-p6">O registro do que a pêÂ¡gina mostrou num dado momento, com carimbo de tempo. êâ° a evidêÂªncia da busca.</dd></div>
         </dl>
       </aside>
 
@@ -374,25 +374,25 @@
 
       <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> A vantagem que o vêÂ­deo destaca</h3>
-        <p class="text-neutral-300 mb-4" data-ARCKHê-block="m2-1-p7">"VocêÂª faz o Astra fazer o trabalho pesado na primeira vez, e depois executa o fluxo com um modelo de nêÂ­vel mais baixo." A ferramenta gerada êÂ© cêÂ³digo comum: nêÂ£o depende do modelo que a escreveu. Um agente local, um Codex de plano menor ou vocêÂª mesmo no terminal rodam a mesma coisa.</p>
+        <p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m2-1-p7">"VocêÂª faz o Astra fazer o trabalho pesado na primeira vez, e depois executa o fluxo com um modelo de nêÂ­vel mais baixo." A ferramenta gerada êÂ© cêÂ³digo comum: nêÂ£o depende do modelo que a escreveu. Um agente local, um Codex de plano menor ou vocêÂª mesmo no terminal rodam a mesma coisa.</p>
         
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 2 -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-2-1#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-2-1#topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÂ O prompt 01, traduzido</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-p8">Antes de colar, prepare: uma sessêÂ£o do Codex desktop com o navegador interno habilitado, duas datas futuras (com ano) e uma pasta de saêÂ­da vazia. O vêÂ­deo insiste em nomear o navegador interno no prompt, senêÂ£o "de vez em quando ele usa o Chrome e aproveita as suas sessêÂµes".</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-p8">Antes de colar, prepare: uma sessêÂ£o do Codex desktop com o navegador interno habilitado, duas datas futuras (com ano) e uma pasta de saêÂ­da vazia. O vêÂ­deo insiste em nomear o navegador interno no prompt, senêÂ£o "de vez em quando ele usa o Chrome e aproveita as suas sessêÂµes".</p>
 
       <div class="codebox bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
         <div class="px-5 py-3 border-b border-dark-600 flex items-start justify-between gap-3 flex-wrap">
@@ -431,24 +431,24 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Uma linha que economiza uma tarde</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m2-1-p9">A frase "compare um resultado exportado com a pêÂ¡gina" êÂ© o que impede a ferramenta de exportar o preêÂ§o do cartêÂ£o errado. Sem ela, vocêÂª recebe JSON bonito e tarifa de outro voo.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m2-1-p9">A frase "compare um resultado exportado com a pêÂ¡gina" êÂ© o que impede a ferramenta de exportar o preêÂ§o do cartêÂ£o errado. Sem ela, vocêÂª recebe JSON bonito e tarifa de outro voo.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 3 -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-2-1#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-2-1#topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold">ê°Å¸Â§Â© Planejador local e adaptador de navegador sêÂ£o coisas separadas</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-p10">O <a href="https://github.com/promptadvisers/google-flights-cli" target="_blank" class="text-sky-400 hover:text-sky-300 underline decoration-dotted">google-flights-cli</a> que acompanha o kit deixa a fronteira explêÂ­cita no prêÂ³prio README: "um terminal sozinho pode planejar buscas, reproduzir capturas, exportar dados e comparar histêÂ³rico. NêÂ£o pode buscar tarifa nova com este adaptador." O comando <code>run</code> devolvendo <code>requires_codex</code> êÂ© o comportamento esperado, nêÂ£o um erro.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-p10">O <a href="https://github.com/promptadvisers/google-flights-cli" target="_blank" class="text-sky-400 hover:text-sky-300 underline decoration-dotted">google-flights-cli</a> que acompanha o kit deixa a fronteira explêÂ­cita no prêÂ³prio README: "um terminal sozinho pode planejar buscas, reproduzir capturas, exportar dados e comparar histêÂ³rico. NêÂ£o pode buscar tarifa nova com este adaptador." O comando <code>run</code> devolvendo <code>requires_codex</code> êÂ© o comportamento esperado, nêÂ£o um erro.</p>
 
       <figure class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
         <svg viewBox="0 0 800 300" class="w-full h-auto" role="img" aria-label="A fronteira da ferramenta: êÂ  esquerda o que roda em qualquer terminal, êÂ  direita o que sêÂ³ existe dentro de uma tarefa do Codex com o navegador interno"><defs>
@@ -476,19 +476,19 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> A honestidade que o prompt exige</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m2-1-p11">"NêÂ£o afirme que um comando de terminal busca tarifa ao vivo se ele nêÂ£o busca." Essa linha existe porque a primeira versêÂ£o de qualquer ferramenta dessas tende a prometer o que sêÂ³ o navegador entrega. Se a sua CLI gerada diz que busca sem Codex, teste sem Codex antes de acreditar.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m2-1-p11">"NêÂ£o afirme que um comando de terminal busca tarifa ao vivo se ele nêÂ£o busca." Essa linha existe porque a primeira versêÂ£o de qualquer ferramenta dessas tende a prometer o que sêÂ³ o navegador entrega. Se a sua CLI gerada diz que busca sem Codex, teste sem Codex antes de acreditar.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 4 -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-2-1#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-2-1#topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold">ê¢Åâ¦ A prova: dois pares de datas, uma tarifa que confere</h2>
@@ -502,7 +502,7 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Duas pastas, duas execuêÂ§êÂµes</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-1-p12">Cada par de datas gerou a prêÂ³pria pasta com plano, captura e exportaêÂ§êÂ£o. Se as duas execuêÂ§êÂµes escreveram na mesma pasta, a segunda apagou a evidêÂªncia da primeira.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-p12">Cada par de datas gerou a prêÂ³pria pasta com plano, captura e exportaêÂ§êÂ£o. Se as duas execuêÂ§êÂµes escreveram na mesma pasta, a segunda apagou a evidêÂªncia da primeira.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -510,7 +510,7 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Uma tarifa exportada bate com a pêÂ¡gina</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-1-p13">Abra o JSON e a captura lado a lado. Companhia, total para o grupo e paradas da ida têÂªm que ser os mesmos. Uma divergêÂªncia aqui êÂ© falha do parser, nêÂ£o do site.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-p13">Abra o JSON e a captura lado a lado. Companhia, total para o grupo e paradas da ida têÂªm que ser os mesmos. Uma divergêÂªncia aqui êÂ© falha do parser, nêÂ£o do site.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -518,7 +518,7 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">O que nêÂ£o foi verificado estêÂ¡ marcado</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-1-p14">Detalhes da volta e cabine em todos os trechos aparecem como "unknown" se o agente nêÂ£o os viu. Um zero ou um valor inventado no lugar reprova.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-p14">Detalhes da volta e cabine em todos os trechos aparecem como "unknown" se o agente nêÂ£o os viu. Um zero ou um valor inventado no lugar reprova.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -526,7 +526,7 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Escopo do preêÂ§o declarado</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-1-p15">O relatêÂ³rio diz se o nêÂºmero êÂ© um "a partir de" exibido na lista ou o preêÂ§o de um itinerêÂ¡rio completo selecionado. SêÂ£o coisas diferentes e o Google mostra as duas.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-p15">O relatêÂ³rio diz se o nêÂºmero êÂ© um "a partir de" exibido na lista ou o preêÂ§o de um itinerêÂ¡rio completo selecionado. SêÂ£o coisas diferentes e o Google mostra as duas.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -534,7 +534,7 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Carimbo de tempo e link</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-1-p16">Cada tarifa tem hora de coleta e link de origem. Sem isso, vocêÂª nêÂ£o sabe se estêÂ¡ comparando preêÂ§os de hoje com os de semana passada.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-p16">Cada tarifa tem hora de coleta e link de origem. Sem isso, vocêÂª nêÂ£o sabe se estêÂ¡ comparando preêÂ§os de hoje com os de semana passada.</p>
           </div>
         </div>
       </div>
@@ -555,21 +555,21 @@ Entregue um guia de inêÂ­cio rêÂ¡pido, notas de dependêÂªncia do 
         </div>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 5 -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-2-1#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-2-1#topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â Explorar rotas com orêÂ§amento: multi-city e alternativas</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-p17">No vêÂ­deo, a primeira versêÂ£o da CLI ficou "viciada" na rota Montreal ê¢â â Sydney. A segunda rodada pediu que ela funcionasse com qualquer combinaêÂ§êÂ£o e testasse viagens multi-cidade, usando o que o modelo sabe de blogs sobre milhas e aeroportos alternativos. O kit transformou essa rodada num prompt com <strong class="text-blue-400">orêÂ§amento</strong>: um nêÂºmero mêÂ¡ximo de buscas no navegador, para o agente nêÂ£o passar a noite testando.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-p17">No vêÂ­deo, a primeira versêÂ£o da CLI ficou "viciada" na rota Montreal ê¢â â Sydney. A segunda rodada pediu que ela funcionasse com qualquer combinaêÂ§êÂ£o e testasse viagens multi-cidade, usando o que o modelo sabe de blogs sobre milhas e aeroportos alternativos. O kit transformou essa rodada num prompt com <strong class="text-blue-400">orêÂ§amento</strong>: um nêÂºmero mêÂ¡ximo de buscas no navegador, para o agente nêÂ£o passar a noite testando.</p>
 
       <div class="codebox bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
         <div class="px-5 py-3 border-b border-dark-600 flex items-start justify-between gap-3 flex-wrap">
@@ -594,24 +594,24 @@ Classifique apenas observaêÂ§êÂµes completas e recentes com o mesmo es
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Duas frases que o agente nunca pode dizer</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m2-1-p18">"Esta êÂ© a tarifa mais barata que existe" e "hêÂ¡ assento de milhas disponêÂ­vel nesta data". A primeira exige uma busca exaustiva que o orêÂ§amento nêÂ£o permite; a segunda exige acesso ao programa de milhas, que a ferramenta nêÂ£o tem. O prompt proêÂ­be as duas por escrito.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m2-1-p18">"Esta êÂ© a tarifa mais barata que existe" e "hêÂ¡ assento de milhas disponêÂ­vel nesta data". A primeira exige uma busca exaustiva que o orêÂ§amento nêÂ£o permite; a segunda exige acesso ao programa de milhas, que a ferramenta nêÂ£o tem. O prompt proêÂ­be as duas por escrito.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 6 -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-2-1#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-2-1#topico-6" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold">ê¢ÂÂ±ê¯Â¸Â Medir se o reuso ajuda de verdade</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-p19">O vêÂ­deo fez o teste que a maioria pula: uma rota nova (Toronto ê¢â â Lisboa, depois Toronto ê¢â â Seul) em duas sessêÂµes novas, uma usando a CLI e outra usando computer use do zero. Os resultados foram <strong class="text-blue-400">77 segundos contra 23</strong> e <strong class="text-blue-400">50 contra 25</strong>. O kit transformou esse teste num prompt, e acrescentou o aviso que o vêÂ­deo nêÂ£o faz: sêÂ£o duas mediêÂ§êÂµes.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-p19">O vêÂ­deo fez o teste que a maioria pula: uma rota nova (Toronto ê¢â â Lisboa, depois Toronto ê¢â â Seul) em duas sessêÂµes novas, uma usando a CLI e outra usando computer use do zero. Os resultados foram <strong class="text-blue-400">77 segundos contra 23</strong> e <strong class="text-blue-400">50 contra 25</strong>. O kit transformou esse teste num prompt, e acrescentou o aviso que o vêÂ­deo nêÂ£o faz: sêÂ£o duas mediêÂ§êÂµes.</p>
 
       <figure class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
         <svg viewBox="0 0 800 226" class="w-full h-auto" role="img" aria-label="Tempo por busca nas duas rotas testadas no vêÂ­deo: computer use puro contra a ferramenta gerada"><defs>
@@ -651,11 +651,11 @@ Reporte cada execuêÂ§êÂ£o e os limites de amostra pequena. Distinga te
         <ul class="space-y-2 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">&#8226;</span><span>Se a ferramenta êÂ© mais rêÂ¡pida <strong>com a mesma cobertura</strong>. Mais rêÂ¡pida entregando menos campos nêÂ£o conta.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">&#8226;</span><span>Se ela êÂ© mais <strong>confiêÂ¡vel</strong>: menos tentativas falhas, menos chamadas de ferramenta.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">&#8226;</span><span>Se vale <strong>manter</strong>: uma ferramenta que quebra a cada mudanêÂ§a de tela do site pode custar mais do que a navegaêÂ§êÂ£o direta.</span></li></ul>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
@@ -710,8 +710,8 @@ Reporte cada execuêÂ§êÂ£o e os limites de amostra pequena. Distinga te
   <footer class="border-t border-dark-600 mt-16 py-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
       <p>Computer Use com o GPT-6 Astra êÂ· Trilha 2 ê¢â¬â Os cinco fluxos êÂ· 2026 êÂ·
-        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> -
-        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300">PRO</a></p>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> -
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300">PRO</a></p>
       <p class="text-xs">Fontes: <a href="https://www.youtube.com/watch?v=tU-fO6cADvQ" target="_blank" class="text-sky-400 hover:text-sky-300">vêÂ­deo "O uso do computador pelo GPT-6 Astra êÂ© absurdamente bom"</a> êÂ· Computer Use Field Guide e kit de prompts (Prompt Advisers, 05/09/2026) êÂ· <a href="https://github.com/promptadvisers/google-flights-cli" target="_blank" class="text-sky-400 hover:text-sky-300">google-flights-cli</a> (MIT). Prompts traduzidos e adaptados.</p>
     </div>
   </footer>
@@ -741,7 +741,7 @@ Reporte cada execuêÂ§êÂ£o e os limites de amostra pequena. Distinga te
       html.classList.toggle('dark');
       const dark = html.classList.contains('dark');
       localStorage.setItem('theme', dark ? 'dark' : 'light');
-      if (window.ARCKHê && ARCKHê.setPref) { try { ARCKHê.setPref('theme', dark ? 'ARCKHê-dark' : 'claro'); } catch (e) {} }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { try { ARCKHÉ.setPref('theme', dark ? 'ARCKHÉ-dark' : 'claro'); } catch (e) {} }
     });
     function openModal(modalId) { const m = document.getElementById(modalId); if (m) { m.classList.remove('hidden'); document.body.style.overflow = 'hidden'; } }
     function closeModal() { document.querySelectorAll('.modal').forEach(m => m.classList.add('hidden')); document.body.style.overflow = 'auto'; }
@@ -766,7 +766,7 @@ Reporte cada execuêÂ§êÂ£o e os limites de amostra pequena. Distinga te
 
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

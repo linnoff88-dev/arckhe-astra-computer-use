@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="astracu">
+  <meta name="ARCKHÉ-course" content="astracu">
   <title>O que êÂ© computer use e por que agora | Computer Use com o GPT-6 Astra</title>
   <meta name="description" content="Computer use existe hêÂ¡ mais de um ano. O que mudou com o GPT-6 Astra êÂ© que ele ficou bom o bastante para virar rotina: testar apps, editar vêÂ­deo, mexer no celular pelo computador. Este mêÂ³dulo define os termos e explica onde essa capacidade entra.">
 
@@ -12,22 +12,22 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-      else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+      else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
     } catch (e) { p = clone(DEF); }
-    var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
     if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
     if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
     html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
     html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
     var s = html.style; var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
     var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
     s.setProperty('--font-body', fam);
@@ -47,7 +47,7 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (obrigatêÂ³rio em toda pêÂ¡gina) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
 {
  "course": "astracu",
  "tracks": [
@@ -213,16 +213,16 @@
     .qz-fb { display:none; } .qz[data-answered] .qz-fb { display:block; }
 
     /* TOC do mêÂ³dulo êÂ© um bloco inline, nêÂ£o uma barra lateral sticky */
-    [data-ARCKHê-toc] { position: static !important; top: auto !important; max-height: none !important; }
+    [data-ARCKHÉ-toc] { position: static !important; top: auto !important; max-height: none !important; }
     /* Painel de aparêÂªncia (classes internas) */
-    .ARCKHê-appearance-sec { margin-bottom: .75rem; }
-    .ARCKHê-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
-    .ARCKHê-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
-    .ARCKHê-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
-    .ARCKHê-chip:hover { border-color: #FACC15; }
-    .ARCKHê-chip[aria-pressed="true"], .ARCKHê-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
-    html:not(.dark) .ARCKHê-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
-    html:not(.dark) .ARCKHê-chip[aria-pressed="true"], html:not(.dark) .ARCKHê-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
+    .ARCKHÉ-appearance-sec { margin-bottom: .75rem; }
+    .ARCKHÉ-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
+    .ARCKHÉ-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
+    .ARCKHÉ-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
+    .ARCKHÉ-chip:hover { border-color: #FACC15; }
+    .ARCKHÉ-chip[aria-pressed="true"], .ARCKHÉ-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
+    html:not(.dark) .ARCKHÉ-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
+    html:not(.dark) .ARCKHÉ-chip[aria-pressed="true"], html:not(.dark) .ARCKHÉ-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
     /* Code box */
     .codebox pre { white-space: pre-wrap; word-break: break-word; }
     
@@ -240,9 +240,9 @@
             <span class="font-bold text-lg hidden md:inline">Computer Use</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600 hidden sm:inline">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium hidden sm:inline">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300 hover:opacity-80 text-sm font-medium hidden sm:inline">PRO</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../../curso/trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10">
@@ -253,11 +253,11 @@
             <span class="sm:hidden">T2</span>
             <span class="hidden sm:inline">Cinco fluxos</span>
           </a>
-          <button type="button" data-ARCKHê-journey-open class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold text-primary bg-primary/10 hover:bg-primary/20 transition-colors">
+          <button type="button" data-ARCKHÉ-journey-open class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold text-primary bg-primary/10 hover:bg-primary/20 transition-colors">
             <span>ê°Å¸Â§Â­</span><span>Minha jornada</span>
-            <span data-ARCKHê-journey-badge class="text-xs px-1.5 py-0.5 rounded-full bg-primary/20"></span>
+            <span data-ARCKHÉ-journey-badge class="text-xs px-1.5 py-0.5 rounded-full bg-primary/20"></span>
           </button>
-          <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="AparêÂªncia e leitura">
+          <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="AparêÂªncia e leitura">
             <span aria-hidden="true">Aa</span>
           </button>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" title="Tema claro/escuro">
@@ -269,40 +269,40 @@
     </div>
   </nav>
   
-  <div data-ARCKHê-appearance class="ARCKHê-appearance-pop" role="region" aria-label="AparêÂªncia e leitura">
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Tema</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-theme="ARCKHê-dark" class="ARCKHê-chip">Escuro</button>
-        <button type="button" data-ARCKHê-set-theme="claro" class="ARCKHê-chip">Claro</button>
-        <button type="button" data-ARCKHê-set-theme="sepia" class="ARCKHê-chip">SêÂ©pia</button>
-        <button type="button" data-ARCKHê-set-theme="foco" class="ARCKHê-chip">Foco</button>
-        <button type="button" data-ARCKHê-set-theme="contraste" class="ARCKHê-chip">Contraste</button>
+  <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop" role="region" aria-label="AparêÂªncia e leitura">
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Tema</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="ARCKHÉ-chip">Escuro</button>
+        <button type="button" data-ARCKHÉ-set-theme="claro" class="ARCKHÉ-chip">Claro</button>
+        <button type="button" data-ARCKHÉ-set-theme="sepia" class="ARCKHÉ-chip">SêÂ©pia</button>
+        <button type="button" data-ARCKHÉ-set-theme="foco" class="ARCKHÉ-chip">Foco</button>
+        <button type="button" data-ARCKHÉ-set-theme="contraste" class="ARCKHÉ-chip">Contraste</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Tamanho do texto</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-fontscale="90" class="ARCKHê-chip">A-</button>
-        <button type="button" data-ARCKHê-set-fontscale="100" class="ARCKHê-chip">A</button>
-        <button type="button" data-ARCKHê-set-fontscale="115" class="ARCKHê-chip">A+</button>
-        <button type="button" data-ARCKHê-set-fontscale="130" class="ARCKHê-chip">A++</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Tamanho do texto</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-fontscale="90" class="ARCKHÉ-chip">A-</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="100" class="ARCKHÉ-chip">A</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="115" class="ARCKHÉ-chip">A+</button>
+        <button type="button" data-ARCKHÉ-set-fontscale="130" class="ARCKHÉ-chip">A++</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Fonte</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-font="inter" class="ARCKHê-chip">Inter</button>
-        <button type="button" data-ARCKHê-set-font="system" class="ARCKHê-chip">Sistema</button>
-        <button type="button" data-ARCKHê-set-font="leitura" class="ARCKHê-chip">Leitura</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Fonte</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-font="inter" class="ARCKHÉ-chip">Inter</button>
+        <button type="button" data-ARCKHÉ-set-font="system" class="ARCKHÉ-chip">Sistema</button>
+        <button type="button" data-ARCKHÉ-set-font="leitura" class="ARCKHÉ-chip">Leitura</button>
       </div>
     </div>
-    <div class="ARCKHê-appearance-sec">
-      <p class="ARCKHê-appearance-label">Entrelinha</p>
-      <div class="ARCKHê-appearance-row">
-        <button type="button" data-ARCKHê-set-leading="1.5" class="ARCKHê-chip">Compacta</button>
-        <button type="button" data-ARCKHê-set-leading="1.7" class="ARCKHê-chip">Normal</button>
-        <button type="button" data-ARCKHê-set-leading="1.9" class="ARCKHê-chip">Ampla</button>
+    <div class="ARCKHÉ-appearance-sec">
+      <p class="ARCKHÉ-appearance-label">Entrelinha</p>
+      <div class="ARCKHÉ-appearance-row">
+        <button type="button" data-ARCKHÉ-set-leading="1.5" class="ARCKHÉ-chip">Compacta</button>
+        <button type="button" data-ARCKHÉ-set-leading="1.7" class="ARCKHÉ-chip">Normal</button>
+        <button type="button" data-ARCKHÉ-set-leading="1.9" class="ARCKHÉ-chip">Ampla</button>
       </div>
     </div>
   </div>
@@ -326,15 +326,15 @@
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">40</div><div class="text-xs text-neutral-400">Minutos</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div><div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Fundamento</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:1-1" class="ARCKHê-meter max-w-md mt-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo">
-        <div class="flex justify-between text-sm text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar h-2 bg-dark-700 rounded-full overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-emerald-500 rounded-full transition-all" data-ARCKHê-meter-fill style="width:0%"></div></div>
+      <div data-ARCKHÉ-meter="modulo:1-1" class="ARCKHÉ-meter max-w-md mt-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo">
+        <div class="flex justify-between text-sm text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar h-2 bg-dark-700 rounded-full overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-emerald-500 rounded-full transition-all" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
       </div>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 ARCKHê-prose" data-ARCKHê-module="1-1" data-ARCKHê-track="1">
-    <nav aria-label="TêÂ³picos deste mêÂ³dulo" class="mb-12 bg-dark-800 rounded-xl border border-dark-600 p-5" data-ARCKHê-toc>
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 ARCKHÉ-prose" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
+    <nav aria-label="TêÂ³picos deste mêÂ³dulo" class="mb-12 bg-dark-800 rounded-xl border border-dark-600 p-5" data-ARCKHÉ-toc>
       <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500 mb-3">Neste mêÂ³dulo</p>
       <ol class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
         <li><a href="#topico-1" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">1</span><span>O que êÂ© computer use, em termos exatos</span></a></li><li><a href="#topico-2" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">2</span><span>Por que o Astra mudou a conversa</span></a></li><li><a href="#topico-3" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">3</span><span>A tese: onde nêÂ£o existe API, conector nem MCP</span></a></li><li><a href="#topico-4" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">4</span><span>TrêÂªs superfêÂ­cies: navegador, desktop e celular espelhado</span></a></li><li><a href="#topico-5" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">5</span><span>Limites e seguranêÂ§a antes da primeira execuêÂ§êÂ£o</span></a></li><li><a href="#topico-6" class="flex items-start gap-2 text-neutral-300 hover:text-emerald-400"><span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">6</span><span>Os cinco fluxos num mapa</span></a></li>
@@ -342,17 +342,17 @@
     </nav>
 
     <!-- TêâPICO 1 -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-1-1#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-1-1#topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold">ê°Å¸Â§Â  O que êÂ© computer use, em termos exatos</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-p1">Quando vocêÂª pede a um modelo de IA que "abra o Descript e suba este vêÂ­deo", ele nêÂ£o tem um botêÂ£o mêÂ¡gico para isso. O que ele tem êÂ© um <strong class="text-emerald-400">ciclo</strong>: captura a tela, olha, decide a prêÂ³xima aêÂ§êÂ£o (clicar em tal coordenada, digitar tal texto, rolar), executa, captura de novo. Esse ciclo repetido, com um objetivo declarado no inêÂ­cio, êÂ© o que se chama de <strong class="text-emerald-400">computer use</strong>.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-p1">Quando vocêÂª pede a um modelo de IA que "abra o Descript e suba este vêÂ­deo", ele nêÂ£o tem um botêÂ£o mêÂ¡gico para isso. O que ele tem êÂ© um <strong class="text-emerald-400">ciclo</strong>: captura a tela, olha, decide a prêÂ³xima aêÂ§êÂ£o (clicar em tal coordenada, digitar tal texto, rolar), executa, captura de novo. Esse ciclo repetido, com um objetivo declarado no inêÂ­cio, êÂ© o que se chama de <strong class="text-emerald-400">computer use</strong>.</p>
 
       <aside class="bg-dark-800/60 rounded-xl border border-dashed border-emerald-500/30 p-5 mb-6">
         <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-3">Novo aqui? Termos deste têÂ³pico</p>
         <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
-          <div><dt class="font-semibold text-neutral-100">Modelo</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-1-p2">A rede neural que raciocina e escreve. Sozinha, sêÂ³ produz texto. O GPT-6 Astra êÂ© um modelo.</dd></div><div><dt class="font-semibold text-neutral-100">Agente</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-1-p3">Um modelo rodando num ciclo com ferramentas: ele age, observa o resultado e decide o prêÂ³ximo passo, sem que vocêÂª digite cada instruêÂ§êÂ£o.</dd></div><div><dt class="font-semibold text-neutral-100">Ferramenta</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-1-p4">Uma aêÂ§êÂ£o que o agente pode disparar: rodar um comando, ler um arquivo, buscar na web, ou, no caso deste curso, controlar mouse, teclado e tela.</dd></div><div><dt class="font-semibold text-neutral-100">Computer use</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-1-p5">O conjunto de ferramentas que dêÂ¡ ao agente olhos (captura de tela) e mêÂ£os (mouse e teclado) sobre um computador real ou virtual.</dd></div><div><dt class="font-semibold text-neutral-100">Navegador interno</dt><dd class="text-neutral-400" data-ARCKHê-block="m1-1-p6">Um navegador que o prêÂ³prio app do Codex abre e controla, separado do seu Chrome. êâ° o alvo mais previsêÂ­vel para computer use.</dd></div>
+          <div><dt class="font-semibold text-neutral-100">Modelo</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-1-p2">A rede neural que raciocina e escreve. Sozinha, sêÂ³ produz texto. O GPT-6 Astra êÂ© um modelo.</dd></div><div><dt class="font-semibold text-neutral-100">Agente</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-1-p3">Um modelo rodando num ciclo com ferramentas: ele age, observa o resultado e decide o prêÂ³ximo passo, sem que vocêÂª digite cada instruêÂ§êÂ£o.</dd></div><div><dt class="font-semibold text-neutral-100">Ferramenta</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-1-p4">Uma aêÂ§êÂ£o que o agente pode disparar: rodar um comando, ler um arquivo, buscar na web, ou, no caso deste curso, controlar mouse, teclado e tela.</dd></div><div><dt class="font-semibold text-neutral-100">Computer use</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-1-p5">O conjunto de ferramentas que dêÂ¡ ao agente olhos (captura de tela) e mêÂ£os (mouse e teclado) sobre um computador real ou virtual.</dd></div><div><dt class="font-semibold text-neutral-100">Navegador interno</dt><dd class="text-neutral-400" data-ARCKHÉ-block="m1-1-p6">Um navegador que o prêÂ³prio app do Codex abre e controla, separado do seu Chrome. êâ° o alvo mais previsêÂ­vel para computer use.</dd></div>
         </dl>
       </aside>
 
@@ -392,21 +392,21 @@
         <ul class="space-y-2 text-neutral-300"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">&#8226;</span><span>NêÂ£o êÂ© um <strong>script</strong> gravado: um script repete coordenadas fixas e quebra quando a tela muda; o agente lêÂª a tela a cada passo.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">&#8226;</span><span>NêÂ£o êÂ© uma <strong>API</strong>: a API conversa com o sistema por trêÂ¡s da tela; computer use conversa com a tela em si.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">&#8226;</span><span>NêÂ£o êÂ© um <strong>MCP</strong>: um servidor MCP expêÂµe funêÂ§êÂµes nomeadas para o modelo chamar; computer use êÂ© o que vocêÂª usa quando ninguêÂ©m escreveu esse servidor.</span></li></ul>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 2 -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-1-1#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-1-1#topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ Por que o Astra mudou a conversa</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-p7">Computer use nêÂ£o êÂ© novidade. O que mudou êÂ© o modelo por trêÂ¡s. A <a href="https://openai.com/index/gpt-6-astra/" target="_blank" class="text-sky-400 hover:text-sky-300 underline decoration-dotted">pêÂ¡gina de lanêÂ§amento do GPT-6 Astra</a> publica dois testes que importam diretamente para este curso: um mede se o modelo <strong class="text-emerald-400">acha o controle certo na tela</strong> (ScreenSpot Pro) e outro mede se ele <strong class="text-emerald-400">termina tarefas reais num computador</strong> (OSWorld 2.0). Nos dois, a comparaêÂ§êÂ£o êÂ© com o modelo anterior, o GPT-5.6, chamado de Sol.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-p7">Computer use nêÂ£o êÂ© novidade. O que mudou êÂ© o modelo por trêÂ¡s. A <a href="https://openai.com/index/gpt-6-astra/" target="_blank" class="text-sky-400 hover:text-sky-300 underline decoration-dotted">pêÂ¡gina de lanêÂ§amento do GPT-6 Astra</a> publica dois testes que importam diretamente para este curso: um mede se o modelo <strong class="text-emerald-400">acha o controle certo na tela</strong> (ScreenSpot Pro) e outro mede se ele <strong class="text-emerald-400">termina tarefas reais num computador</strong> (OSWorld 2.0). Nos dois, a comparaêÂ§êÂ£o êÂ© com o modelo anterior, o GPT-5.6, chamado de Sol.</p>
 
       <figure class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
         <svg viewBox="0 0 800 226" class="w-full h-auto" role="img" aria-label="Dois testes de computer use, modelo anterior (Sol) contra Astra: achar o controle na tela e concluir tarefas no computador"><defs>
@@ -437,35 +437,35 @@
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê°Å¸Å½Å¡ê¯Â¸Â</div>
           <h4 class="font-semibold text-emerald-400 mb-2">Modo high</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p8">Mais raciocêÂ­nio por passo. No vêÂ­deo-fonte, êÂ© o modo recomendado para computer use: menos cliques errados, mais verificaêÂ§êÂ£o.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p8">Mais raciocêÂ­nio por passo. No vêÂ­deo-fonte, êÂ© o modo recomendado para computer use: menos cliques errados, mais verificaêÂ§êÂ£o.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê¢Å¡Â¡</div>
           <h4 class="font-semibold text-emerald-400 mb-2">Modo fast</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p9">Menos latêÂªncia por aêÂ§êÂ£o. êÅ¡til quando a tarefa êÂ© repetitiva e a interface êÂ© estêÂ¡vel, como uma busca jêÂ¡ mapeada.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p9">Menos latêÂªncia por aêÂ§êÂ£o. êÅ¡til quando a tarefa êÂ© repetitiva e a interface êÂ© estêÂ¡vel, como uma busca jêÂ¡ mapeada.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê¢ÂÂ³</div>
           <h4 class="font-semibold text-emerald-400 mb-2">Tarefas longas</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p10">O Astra aguenta horas numa tarefa com muitos passos. êâ° o que permite "manda e volta depois", como o polling de render a cada 30 minutos.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p10">O Astra aguenta horas numa tarefa com muitos passos. êâ° o que permite "manda e volta depois", como o polling de render a cada 30 minutos.</p>
         </div>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 3 -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-1-1#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-1-1#topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÅ A tese: onde nêÂ£o existe API, conector nem MCP</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-p11">A frase que resume o vêÂ­deo-fonte êÂ© simples: dominar computer use "permite destravar fluxos que nêÂ£o têÂªm coisas como conectores ou APIs". Toda decisêÂ£o deste curso parte daêÂ­. Antes de mandar um agente clicar, pergunte: <strong class="text-emerald-400">existe um caminho por trêÂ¡s da tela?</strong> Se existe, use-o. Se nêÂ£o existe, computer use êÂ© o caminho.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-p11">A frase que resume o vêÂ­deo-fonte êÂ© simples: dominar computer use "permite destravar fluxos que nêÂ£o têÂªm coisas como conectores ou APIs". Toda decisêÂ£o deste curso parte daêÂ­. Antes de mandar um agente clicar, pergunte: <strong class="text-emerald-400">existe um caminho por trêÂ¡s da tela?</strong> Se existe, use-o. Se nêÂ£o existe, computer use êÂ© o caminho.</p>
 
       <figure class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
         <svg viewBox="0 0 800 266" class="w-full h-auto" role="img" aria-label="Dois caminhos atêÂ© o mesmo software: por trêÂ¡s da tela (API, conector, MCP) ou pela frente da tela (computer use)"><defs>
@@ -496,19 +496,19 @@
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> O custo escondido</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-1-p12">Cada passo de computer use êÂ© uma captura de tela, uma rodada de raciocêÂ­nio e uma aêÂ§êÂ£o. Uma busca de voo pode levar 50 a 80 segundos por esse caminho. êâ° por isso que o primeiro fluxo da Trilha 2 ensina a usar computer use uma vez para mapear a interface e depois gerar uma ferramenta de linha de comando que roda com modelo mais barato.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-1-p12">Cada passo de computer use êÂ© uma captura de tela, uma rodada de raciocêÂ­nio e uma aêÂ§êÂ£o. Uma busca de voo pode levar 50 a 80 segundos por esse caminho. êâ° por isso que o primeiro fluxo da Trilha 2 ensina a usar computer use uma vez para mapear a interface e depois gerar uma ferramenta de linha de comando que roda com modelo mais barato.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 4 -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-1-1#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-1-1#topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ê¯Â¸Â TrêÂªs superfêÂ­cies: navegador, desktop e celular espelhado</h2>
@@ -550,35 +550,35 @@
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê°Å¸ÅÂ</div>
           <h4 class="font-semibold text-emerald-400 mb-2">Navegador interno</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p13">PrevisêÂ­vel e isolado. Comece por aqui. êâ° onde o fluxo 01 (busca vira ferramenta) roda inteiro.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p13">PrevisêÂ­vel e isolado. Comece por aqui. êâ° onde o fluxo 01 (busca vira ferramenta) roda inteiro.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê°Å¸âÂ»</div>
           <h4 class="font-semibold text-emerald-400 mb-2">Desktop</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p14">AlcanêÂ§a tudo que estêÂ¡ instalado. Fluxos 02, 03 e 04. Exige que vocêÂª deixe o app aberto e logado.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p14">AlcanêÂ§a tudo que estêÂ¡ instalado. Fluxos 02, 03 e 04. Exige que vocêÂª deixe o app aberto e logado.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
           <div class="text-2xl mb-2">ê°Å¸âÂ±</div>
           <h4 class="font-semibold text-emerald-400 mb-2">Celular espelhado</h4>
-          <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p15">O mais surpreendente do vêÂ­deo: o agente "assume o telefone" pela janela de espelhamento. Fluxo 05.</p>
+          <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p15">O mais surpreendente do vêÂ­deo: o agente "assume o telefone" pela janela de espelhamento. Fluxo 05.</p>
         </div>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 5 -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-1-1#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-1-1#topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold">ê°Å¸âºÂ¡ê¯Â¸Â Limites e seguranêÂ§a antes da primeira execuêÂ§êÂ£o</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-p16">O guia de campo que acompanha o kit de prompts tem uma seêÂ§êÂ£o chamada "antes da primeira execuêÂ§êÂ£o". Ela cabe em cinco regras, e todas aparecem, com variaêÂ§êÂµes, nos cinco prompts da Trilha 2.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-p16">O guia de campo que acompanha o kit de prompts tem uma seêÂ§êÂ£o chamada "antes da primeira execuêÂ§êÂ£o". Ela cabe em cinco regras, e todas aparecem, com variaêÂ§êÂµes, nos cinco prompts da Trilha 2.</p>
 
       <div class="space-y-5 mb-6">
         <h3 class="text-lg font-semibold text-emerald-400 mb-2">As cinco regras antes de rodar</h3>
@@ -588,7 +588,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Use uma sessêÂ£o que realmente exponha as ferramentas</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p17">O nome do modelo nêÂ£o garante navegador, controle de desktop ou de celular. Confirme que a tarefa do Codex tem a ferramenta habilitada antes de escrever o prompt.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p17">O nome do modelo nêÂ£o garante navegador, controle de desktop ou de celular. Confirme que a tarefa do Codex tem a ferramenta habilitada antes de escrever o prompt.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -596,7 +596,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">FaêÂ§a login vocêÂª mesmo</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p18">Entre nos apps-alvo com a sua conta antes de comeêÂ§ar. O agente nêÂ£o deve digitar senha nem passar por desafio de autenticaêÂ§êÂ£o.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p18">Entre nos apps-alvo com a sua conta antes de comeêÂ§ar. O agente nêÂ£o deve digitar senha nem passar por desafio de autenticaêÂ§êÂ£o.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -604,7 +604,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Troque todos os marcadores</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p19">Cada <code>&lt;PLACEHOLDER&gt;</code> vira o seu app, arquivo, rota ou conta. Um marcador esquecido êÂ© um agente adivinhando.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p19">Cada <code>&lt;PLACEHOLDER&gt;</code> vira o seu app, arquivo, rota ou conta. Um marcador esquecido êÂ© um agente adivinhando.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -612,7 +612,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Trabalhe em cêÂ³pia de teste</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p20">Para qualquer mudanêÂ§a (configuraêÂ§êÂ£o, ediêÂ§êÂ£o de vêÂ­deo, cêÂ³digo), use uma cêÂ³pia. O original permanece intocado atêÂ© vocêÂª comparar.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p20">Para qualquer mudanêÂ§a (configuraêÂ§êÂ£o, ediêÂ§êÂ£o de vêÂ­deo, cêÂ³digo), use uma cêÂ³pia. O original permanece intocado atêÂ© vocêÂª comparar.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -620,7 +620,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Segredos e desafios sêÂ£o seus</h4>
             
-            <p class="text-neutral-300 text-sm" data-ARCKHê-block="m1-1-p21">Quando aparecer um campo de senha, um cêÂ³digo de dois fatores ou um captcha, o agente para, vocêÂª resolve, a tarefa continua.</p>
+            <p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m1-1-p21">Quando aparecer um campo de senha, um cêÂ³digo de dois fatores ou um captcha, o agente para, vocêÂª resolve, a tarefa continua.</p>
           </div>
         </div>
       </div>
@@ -638,24 +638,24 @@
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> A resposta êÂºtil quando algo dêÂ¡ errado</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-1-p22">O guia êÂ© direto: "estes sêÂ£o modelos prêÂ¡ticos, nêÂ£o resultados garantidos. MudanêÂ§a de interface, acesso êÂ  conta e ferramenta ausente podem bloquear uma execuêÂ§êÂ£o. A resposta êÂºtil êÂ© um bloqueio exato com evidêÂªncia." Um agente que inventa que terminou êÂ© pior do que um que para na tela certa e diz o que falta.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-1-p22">O guia êÂ© direto: "estes sêÂ£o modelos prêÂ¡ticos, nêÂ£o resultados garantidos. MudanêÂ§a de interface, acesso êÂ  conta e ferramenta ausente podem bloquear uma execuêÂ§êÂ£o. A resposta êÂºtil êÂ© um bloqueio exato com evidêÂªncia." Um agente que inventa que terminou êÂ© pior do que um que para na tela certa e diz o que falta.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
     <!-- TêâPICO 6 -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-1-1#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-1-1#topico-6" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â Os cinco fluxos num mapa</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-p23">Cada fluxo da Trilha 2 êÂ© um mêÂ³dulo. Todos seguem a mesma anatomia: um app nomeado, entradas explêÂ­citas, um resultado observêÂ¡vel e uma prova de que terminou. Escolha pelo que dêÂ³i no seu trabalho hoje, nêÂ£o pelo que parece mais impressionante.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-p23">Cada fluxo da Trilha 2 êÂ© um mêÂ³dulo. Todos seguem a mesma anatomia: um app nomeado, entradas explêÂ­citas, um resultado observêÂ¡vel e uma prova de que terminou. Escolha pelo que dêÂ³i no seu trabalho hoje, nêÂ£o pelo que parece mais impressionante.</p>
 
       <div class="overflow-x-auto rounded-xl border border-dark-600 mb-6">
         <table class="w-full text-sm text-left">
@@ -697,14 +697,14 @@
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Por onde comeêÂ§ar</h3>
-        <p class="text-neutral-300" data-ARCKHê-block="m1-1-p24">Se vocêÂª nunca rodou computer use, comece pelo fluxo 01 no navegador interno: êÂ© isolado, nêÂ£o toca em conta sua e produz um arquivo que vocêÂª abre. Se vocêÂª publica MCPs ou skills, o fluxo 02 paga o curso sozinho. Os fluxos 04 e 05 dependem de apps especêÂ­ficos (Descript, iPhone) e ficam para quando os dois primeiros estiverem confortêÂ¡veis.</p>
+        <p class="text-neutral-300" data-ARCKHÉ-block="m1-1-p24">Se vocêÂª nunca rodou computer use, comece pelo fluxo 01 no navegador interno: êÂ© isolado, nêÂ£o toca em conta sua e produz um arquivo que vocêÂª abre. Se vocêÂª publica MCPs ou skills, o fluxo 02 paga o curso sozinho. Os fluxos 04 e 05 dependem de apps especêÂ­ficos (Descript, iPhone) e ficam para quando os dois primeiros estiverem confortêÂ¡veis.</p>
       </div>
       
-      <button type="button" data-ARCKHê-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
-        <span class="ARCKHê-ico-todo" aria-hidden="true">&#9744;</span>
-        <span class="ARCKHê-ico-done" aria-hidden="true">&#9745;</span>
-        <span class="ARCKHê-label-todo">Marcar como lido</span>
-        <span class="ARCKHê-label-done">Lido</span>
+      <button type="button" data-ARCKHÉ-read-toggle class="mt-4 px-4 py-2 rounded-lg text-sm font-medium bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors flex items-center space-x-2 justify-start">
+        <span class="ARCKHÉ-ico-todo" aria-hidden="true">&#9744;</span>
+        <span class="ARCKHÉ-ico-done" aria-hidden="true">&#9745;</span>
+        <span class="ARCKHÉ-label-todo">Marcar como lido</span>
+        <span class="ARCKHÉ-label-done">Lido</span>
       </button>
     </section>
 
@@ -759,8 +759,8 @@
   <footer class="border-t border-dark-600 mt-16 py-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
       <p>Computer Use com o GPT-6 Astra êÂ· Trilha 1 ê¢â¬â Fundamentos e contrato êÂ· 2026 êÂ·
-        <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> -
-        <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 dark:text-slate-300">PRO</a></p>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> -
+        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 dark:text-slate-300">PRO</a></p>
       <p class="text-xs">Fontes: <a href="https://www.youtube.com/watch?v=tU-fO6cADvQ" target="_blank" class="text-sky-400 hover:text-sky-300">vêÂ­deo "O uso do computador pelo GPT-6 Astra êÂ© absurdamente bom"</a> êÂ· Computer Use Field Guide e kit de prompts (Prompt Advisers, 05/09/2026) êÂ· <a href="https://github.com/promptadvisers/google-flights-cli" target="_blank" class="text-sky-400 hover:text-sky-300">google-flights-cli</a> (MIT). Prompts traduzidos e adaptados.</p>
     </div>
   </footer>
@@ -790,7 +790,7 @@
       html.classList.toggle('dark');
       const dark = html.classList.contains('dark');
       localStorage.setItem('theme', dark ? 'dark' : 'light');
-      if (window.ARCKHê && ARCKHê.setPref) { try { ARCKHê.setPref('theme', dark ? 'ARCKHê-dark' : 'claro'); } catch (e) {} }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { try { ARCKHÉ.setPref('theme', dark ? 'ARCKHÉ-dark' : 'claro'); } catch (e) {} }
     });
     function openModal(modalId) { const m = document.getElementById(modalId); if (m) { m.classList.remove('hidden'); document.body.style.overflow = 'hidden'; } }
     function closeModal() { document.querySelectorAll('.modal').forEach(m => m.classList.add('hidden')); document.body.style.overflow = 'auto'; }
@@ -815,7 +815,7 @@
 
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>
