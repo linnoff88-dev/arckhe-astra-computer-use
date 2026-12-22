@@ -1,27 +1,28 @@
-[![arckhe-astra-computer-use — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-computer-use/)
-
 # arckhe-astra-computer-use — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-astra-computer-use](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-computer-use/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-astra-computer-use/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-astra-computer-use/](https://linnoff88-dev.github.io/arckhe-astra-computer-use/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `build/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `FALHAS.md`
+- `assets`
+- `build`
+- `curso`
+- `en`
+- `es`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N12)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-astra-computer-use/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-astra-computer-use)
+Outros projetos do núcleo **N12** — 3D, visual e criativo:
+
+- [astra3d](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)
+- [foto-muda-so-o-detalhe](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/)
+- [astra63-lab](https://linnoff88-dev.github.io/arckhe-astra63-lab/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-astra-computer-use](https://github.com/linnoff88-dev/arckhe-astra-computer-use)
+ARCKHÉ AI · [arckhe-astra-computer-use](https://github.com/linnoff88-dev/arckhe-astra-computer-use)
